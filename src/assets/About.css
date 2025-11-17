@@ -1,0 +1,14 @@
+.my_cart_img {
+    height: 200px;
+}
+
+.my_card_group{
+    margin-top: 50px;
+    width: 900px;
+    height: 700px;
+    margin-left: 350px;
+}
+.card {
+    margin: 20px;
+    box-sizing: border-box;
+}
