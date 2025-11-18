@@ -6,8 +6,6 @@ import Contact from "./assets/Contact";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css"; 
 import React from "react";
-import Footer from "./footer";
-// import 'mdb-react-ui-kit/dist/css/mdb.min.css';
 
 function App() {
   return (
@@ -22,7 +20,7 @@ function App() {
             <Route path="/Contact" element={<Contact/>} />
           </Routes>
         </div>
-        <Footer />
+       
       </div>
     </BrowserRouter>
   );
