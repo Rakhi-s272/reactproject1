@@ -5,50 +5,40 @@ import './Footer.css';
 
 export default function Footer() {
   return (
-    <MDBFooter  className='text-center text-lg-start text-muted custom-footer bg-success'>
-      {/* 🔹 Social Links Section */}
+    <MDBFooter className='text-center text-lg-start text-muted custom-footer bg-success'>
+      
+      {/* Social Links */}
       <section className='d-flex justify-content-center justify-content-lg-between p-4 border-bottom'>
-        <div className='me-5 d-none d-lg-block'>
-          <span>Get connected with  social networks:</span>
+       <div className='me-5 d-none d-lg-block'>
+          <span>Get connected E-commerce social Website:</span>
         </div>
 
         <div>
-          <a href='#' className='me-4 text-reset'>
-            <MDBIcon fab icon="facebook-f" />
-          </a>
-          <a href='#' className='me-4 text-reset'>
-            <MDBIcon fab icon="instagram" />
-          </a>
-          <a href='#' className='me-4 text-reset'>
-            <MDBIcon fab icon="twitter" />
-          </a>
-          <a href='#' className='me-4 text-reset'>
-            <MDBIcon fab icon="linkedin" />
-          </a>
-          <a href='#' className='me-4 text-reset'>
-            <MDBIcon fab icon="github" />
-          </a>
+          <a href='#' className='me-4 text-reset'><MDBIcon fab icon="facebook-f" /></a>
+          <a href='#' className='me-4 text-reset'><MDBIcon fab icon="instagram" /></a>
+          <a href='#' className='me-4 text-reset'><MDBIcon fab icon="twitter" /></a>
+          <a href='#' className='me-4 text-reset'><MDBIcon fab icon="linkedin" /></a>
+          <a href='#' className='me-4 text-reset'><MDBIcon fab icon="github" /></a>
         </div>
       </section>
 
-      {/* 🔹 Main Footer Content */}
+      {/* Main Footer */}
       <section>
         <MDBContainer className='text-center text-md-start mt-5'>
           <MDBRow className='mt-3'>
-
+            
             {/* Company Info */}
             <MDBCol md="3" lg="4" xl="3" className='mx-auto mb-4'>
               <h6 className='text-uppercase fw-bold mb-4'>
                 <MDBIcon icon="utensils" className="me-3" />
-                E commerce Website
+               E-commerce website
               </h6>
-              <p>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Mollitia facere nobis inventore quas incidunt deleniti nostrum eum illo? Dignissimos, suscipit aperiam maiores voluptates culpa iure vel sed est mollitia! Laboriosam.
+              <p>Our E-commerce Social Website combines shopping with social interaction, allowing users to buy products, share reviews, and connect with others, making online shopping more engaging and trustworthy.
 
               </p>
             </MDBCol>
 
-            {/* Navigation Links (React Router Links) */}
+            {/* Links */}
             <MDBCol md="2" lg="2" xl="2" className='mx-auto mb-4'>
               <h6 className='text-uppercase fw-bold mb-4'>Quick Links</h6>
               <p><Link to="/Home" className='text-reset'>Home</Link></p>
@@ -57,7 +47,7 @@ export default function Footer() {
               <p><a href='#' className='text-reset'>Pre-Order</a></p>
             </MDBCol>
 
-            {/* Useful Section */}
+            {/* Services */}
             <MDBCol md="3" lg="2" xl="2" className='mx-auto mb-4'>
               <h6 className='text-uppercase fw-bold mb-4'>Services</h6>
               <p><a href='#' className='text-reset'>Online Delivery</a></p>
@@ -66,23 +56,24 @@ export default function Footer() {
               <p><a href='#' className='text-reset'>Customer Support</a></p>
             </MDBCol>
 
-            {/* Contact Info */}
+            {/* Contact */}
             <MDBCol md="4" lg="3" xl="3" className='mx-auto mb-md-0 mb-4'>
               <h6 className='text-uppercase fw-bold mb-4'>Contact</h6>
               <p><MDBIcon icon="home" className="me-2" /> Delhi, India</p>
               <p><MDBIcon icon="envelope" className="me-3" /> support@zaikaindia.com</p>
-              <p><MDBIcon icon="phone" className="me-3" /> ‪+91 98765 43210‬</p>
-              <p><MDBIcon icon="print" className="me-3" /> ‪+91 98765 43211‬</p>
+              <p><MDBIcon icon="phone" className="me-3" /> +91 98765 43210</p>
+              <p><MDBIcon icon="print" className="me-3" /> +91 98765 43211</p>
             </MDBCol>
 
           </MDBRow>
         </MDBContainer>
       </section>
 
-      {/* 🔹 Copyright */}
+      {/* Copyright */}
       <div className='text-center p-4 footer-bottom'>
-        © 2025 E commerce Website | Designed with ❤ by Rakhi
+        © 2025 E-commerce website | Designed with ❤ by Rakhi
       </div>
+
     </MDBFooter>
-  );
+  );
 }
