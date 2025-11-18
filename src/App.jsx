@@ -5,8 +5,7 @@ import About from "./assets/About";
 import Contact from "./assets/Contact";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css"; 
-import React from "react";
-
+import Footer from "./Footer";
 function App() {
   return (
     <BrowserRouter>
@@ -20,7 +19,7 @@ function App() {
             <Route path="/Contact" element={<Contact/>} />
           </Routes>
         </div>
-       
+       <Footer />
       </div>
     </BrowserRouter>
   );
